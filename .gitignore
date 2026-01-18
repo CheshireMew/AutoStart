@@ -1,0 +1,25 @@
+# User configuration
+config.txt
+messages.txt
+
+# Personal snips (Resolution dependent)
+*.png
+!model_selector.png
+!gemini_high.png
+!send_button.png
+
+# Note: Keeping default images as placeholder/example is optional, 
+# but usually we ignore ALL pngs if they are specific to the user's screen.
+# Here we ignore all to be safe.
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Temp files
+temp_setup.ps1
